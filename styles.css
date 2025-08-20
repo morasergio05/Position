@@ -1,0 +1,120 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    height: 500vh;
+}
+.button-container {
+    position: fixed;
+    bottom: 16px;
+    right: 16px;
+}
+.button-container button {
+    background-color: #673DEC;
+    border-radius: 100px;
+    cursor: pointer;
+    display: flex;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    gap: 8px;
+    justify-content: center;
+    line-height: 24px;
+    padding: 8px 16px 8px 8px;
+    border: none;
+}
+span {
+    color: #FFFFFF;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+header {
+    align-items: center;
+    background-color: #FFFFFF;;
+    display: flex;
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    height: 88px;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    padding: 29px 0 29px 40px;
+}
+.logo-container a button{
+    background-color: transparent;
+    border: none;
+}
+.nav-container {
+    width: 100%;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    padding: 20px 40px;
+    gap: 16px;
+}
+.nav-links {
+    display: flex;
+    gap: 50px;
+    padding-right: 40px;
+    flex-direction: row;
+}
+.nav-links a {
+    text-decoration: none;
+    height: 26px;
+}
+.nav-links button {
+    background-color: transparent;
+    border: none;
+    color: #1d1e20;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    cursor: pointer;
+}
+
+.nav-links button:hover {
+    color: grey;
+    font-weight: 500;
+}
+.nav-data {
+    display: flex;
+    gap: 32px;
+}
+.nav-data div {
+    height: 26px;
+}
+.nav-data a button{
+    background-color: transparent;
+    border: none;
+    color: #1d1e20;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    cursor: pointer;
+}
+
+.login-button  {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #1d1e20;
+    border-radius: 8px;
+}
+.login-button button {
+    font-size: 20px;
+    font-weight: 500;
+    padding: 11px 15px 11px 15px;
+}
